@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Studio",
+  "description": "Premium photography and custom artisanal framing studio based in Visakhapatnam, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
